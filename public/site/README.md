@@ -8,7 +8,7 @@ na raiz do domínio — veja `server.js`, logo depois das rotas `/admin` e `/pla
       styles.css     visual
       main.js        CONFIG + animações
       img/           favicon
-      apresentacao-pontotela.pdf   apresentação de 9 páginas pro lojista baixar
+      apresentacao-pontotela.pdf   apresentação de 8 páginas pro lojista baixar
 
 A apresentação em PDF é servida na raiz (`/apresentacao-pontotela.pdf`) e está
 linkada no CTA final e no rodapé. É o mesmo argumento do site em formato pra

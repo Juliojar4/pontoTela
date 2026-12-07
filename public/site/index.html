@@ -49,7 +49,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pontotela.com.br/">
 <meta property="og:title" content="PontoTela | Mídia Indoor em Itapetininga/SP">
-<meta property="og:description" content="Instalamos uma tela dentro do seu comércio em Itapetininga sem custo nenhum. Instalação, conteúdo e manutenção por nossa conta — na tela passa o seu negócio.">
+<meta property="og:description" content="Instalamos uma tela dentro do seu comércio em Itapetininga sem custo nenhum. Instalação, equipamento e manutenção por nossa conta — e você troca as imagens pelo celular.">
 <meta property="og:image" content="https://pontotela.com.br/img/og-pontotela.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -57,13 +57,13 @@
 <meta property="og:image:alt" content="PontoTela — rede de mídia indoor de Itapetininga/SP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="PontoTela | Mídia Indoor em Itapetininga/SP">
-<meta name="twitter:description" content="Uma tela dentro do seu comércio, sem custo. Instalação, conteúdo e manutenção por nossa conta.">
+<meta name="twitter:description" content="Uma tela dentro do seu comércio, sem custo. Instalação, equipamento e manutenção por nossa conta.">
 <meta name="twitter:image" content="https://pontotela.com.br/img/og-pontotela.png">
 
 <!-- ===================== PERFORMANCE (Core Web Vitals) ===================== -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=20261207c">
 <!-- Fonte carregada sem bloquear a renderização: o CSS do Google entra como
      print e vira "all" no onload. Corta ~1 round-trip do caminho crítico. -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" media="print" onload="this.media='all'">
@@ -87,6 +87,7 @@
     <a href="#a-ideia">A ideia</a>
     <a href="#como-funciona">Nosso processo</a>
     <a href="#na-tela">O que roda na tela</a>
+    <a href="#painel">Painel</a>
     <a href="#sem-custo">Sem custo</a>
     <a href="#faq">Dúvidas</a>
   </nav>
@@ -96,66 +97,49 @@
 <!-- ============ HERO ============ -->
 <main id="topo">
 <section class="hero">
-  <div class="hero-grid">
+  <div class="hero-wrap">
 
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="dot"></span> Mídia indoor · Itapetininga/SP</p>
+    <div class="hero-head">
       <h1>
         PontoTela: mídia indoor em Itapetininga.
         <em>A tela do comércio que move a cidade.</em>
       </h1>
       <p class="lede">
-        Quem senta pra esperar no seu balcão passa uns 30 minutos olhando o celular.
-        A gente coloca uma tela na sua loja — sem custo nenhum pra você — e ela usa esse tempo pra mostrar o que você faz: <strong>seus serviços, seu horário,
-        sua promoção</strong>. E você não mexe em nada — a gente instala, monta o conteúdo
-        e cuida da tela.
+        Seu cliente passa uns 30 minutos esperando no balcão, olhando o celular.
+        A gente instala uma tela na sua loja, coloca suas imagens no ar e paga a conta —
+        <strong>sem custo nenhum</strong>. Você troca tudo pelo celular, e uma IA barra imagem
+        imprópria ou com dado sensível antes de ir pro ar.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-primary" data-wa="Oi! Tenho um comércio em Itapetininga e queria uma tela na minha loja. Meu negócio é: ">
+        <a class="btn btn-primary btn-lg" data-wa="Oi! Tenho um comércio em Itapetininga e queria uma tela na minha loja. Meu negócio é: ">
           Quero uma tela na minha loja
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
         </a>
-        <a class="btn btn-ghost" href="#como-funciona">Ver como funciona</a>
+        <a class="btn btn-ghost btn-lg" href="#como-funciona">Ver como funciona</a>
       </div>
       <p class="hero-note">Quem responde no WhatsApp sou eu. Sem formulário, sem robô, sem cadastro.</p>
     </div>
 
-    <!-- ---- MOCKUP DE TELA ---- -->
-    <div class="hero-screen">
-      <div class="tv" id="tv" role="img" aria-label="Simulação de uma tela do PontoTela alternando o conteúdo do próprio comércio">
-        <div class="tv-bezel">
-          <div class="tv-screen">
-
-            <div class="slide is-active" data-slide style="--slide-bg:#12321f; --slide-fg:#f6f4ee; --slide-accent:#f0a03c">
-              <div class="slide-kicker">Sua tabela</div>
-              <div class="slide-title">Corte · Barba<br>Sobrancelha</div>
-              <div class="slide-foot"><span>Preços atualizados</span><span class="slide-tag">Peça no balcão</span></div>
-            </div>
-
-            <div class="slide" data-slide style="--slide-bg:#f6f4ee; --slide-fg:#101511; --slide-accent:#e9622b">
-              <div class="slide-kicker">Seu horário</div>
-              <div class="slide-title">Terça a sábado<br>9h às 19h</div>
-              <div class="slide-foot"><span>Domingo e segunda fechado</span><span class="slide-tag">Agende antes</span></div>
-            </div>
-
-            <div class="slide" data-slide style="--slide-bg:#e9622b; --slide-fg:#fff8f2; --slide-accent:#101511">
-              <div class="slide-kicker">Sua promoção</div>
-              <div class="slide-title">Combo do mês<br>corte + barba</div>
-              <div class="slide-foot"><span>Só nesta semana</span><span class="slide-tag">@seuinstagram</span></div>
-            </div>
-
-            <div class="slide" data-slide style="--slide-bg:#101511; --slide-fg:#f6f4ee; --slide-accent:#1f9d5a">
-              <div class="slide-kicker">Informação útil</div>
-              <div class="slide-title" id="tv-clock">15:42</div>
-              <div class="slide-foot"><span>Itapetininga · hoje</span><span class="slide-tag">Sol entre nuvens</span></div>
-            </div>
-
-            <div class="tv-progress" id="tv-progress" aria-hidden="true"></div>
-          </div>
-        </div>
-        <div class="tv-stand" aria-hidden="true"></div>
+    <div class="bento">
+      <figure class="tile t-photo">
+        <img src="img/cliente-axis-wide.webp" width="1376" height="768" fetchpriority="high" decoding="async"
+             alt="Tela do PontoTela instalada na recepção da Axis Centro de Movimento, mostrando o anúncio da própria academia">
+        <figcaption><span class="live"></span><span><strong>Axis Centro de Movimento</strong>Tela PontoTela no ar, na recepção</span></figcaption>
+      </figure>
+      <div class="tile t-free">
+        <span class="t-label">Pro seu comércio</span>
+        <b>R$ 0</b>
+        <p>Sem instalação, sem mensalidade, sem manutenção. A tela é nossa — o espaço na tela é seu.</p>
       </div>
-      <p class="tv-caption"><span class="live"></span> Simulação do que passa na tela</p>
+      <div class="tile t-wait">
+        <span class="t-label">Espera média</span>
+        <b>30<small>min</small></b>
+        <span>de atenção de quem já está na loja</span>
+      </div>
+      <div class="tile t-screen">
+        <span class="t-label">Na sua tela</span>
+        <ul aria-label="Seus serviços, seu horário, sua promoção"><li>Seus serviços</li><li aria-hidden="true">Seu horário</li><li aria-hidden="true">Sua promoção</li><li aria-hidden="true">Seus serviços</li></ul>
+      </div>
     </div>
 
   </div>
@@ -245,7 +229,7 @@
     <h2 class="h2" data-reveal>Quatro passos, e nenhum deles dá trabalho pra você.</h2>
     <p class="body-lg" data-reveal>
       Do primeiro oi no zap até a tela ligada, é assim que a gente faz.
-      Nada é instalado antes de você ver como vai ficar.
+      Nenhum dos passos compromete você.
     </p>
   </div>
 
@@ -257,18 +241,18 @@
     </li>
     <li class="step" data-reveal>
       <span class="step-num">02</span>
-      <h3>Montamos o que vai na tela</h3>
-      <p>Manda uma foto, um print ou um áudio dizendo o que você quer mostrar. A arte é por nossa conta e volta pra você aprovar antes de subir.</p>
+      <h3>Você manda suas imagens</h3>
+      <p>As artes prontas da sua loja — tabela, promoção, horário. Sobe pelo painel no celular ou manda no zap, que a gente coloca no ar.</p>
     </li>
     <li class="step" data-reveal>
       <span class="step-num">03</span>
       <h3>Instalamos e deixamos rodando</h3>
-      <p>Levamos a tela, o suporte e o aparelho. Liga na tomada e entra no ar sozinha — sem controle, sem menu, sem tela azul.</p>
+      <p>Tela, suporte e aparelho por nossa conta. Em pouco mais de uma hora está na parede, e daí roda sozinha — sem controle, sem menu, sem tela azul.</p>
     </li>
     <li class="step" data-reveal>
       <span class="step-num">04</span>
-      <h3>Depois é só ir pedindo</h3>
-      <p>Mudou o preço, entrou promoção, virou o mês? Manda no zap que a gente troca daqui. Se o aparelho der problema, o conserto é nosso.</p>
+      <h3>Muda quando quiser</h3>
+      <p>Mudou o preço, entrou promoção, virou o mês? Troca pelo painel no celular ou manda no zap. Se o aparelho der problema, o conserto é nosso.</p>
     </li>
   </ol>
 </section>
@@ -282,11 +266,11 @@
       <p>
         Essa é a primeira pergunta que todo dono faz, e a resposta é curta: quase tudo que
         passa ali é <em>seu</em>. Seus serviços, seus preços, seu horário, sua promoção.
-        No meio entra informação útil pra quem espera — hora, tempo, recado da casa.
+        Em volta, uma moldura com hora, clima e o seu logo.
       </p>
       <p>
-        Mais pra frente, quando a rede estiver de pé, um comércio parceiro da região pode entrar
-        na rotação. Nunca um concorrente seu, nunca no lugar do seu conteúdo, e só se você deixar.
+        <strong>A garantia:</strong> nunca entra concorrente seu na sua tela. Anúncio de parceiro
+        da região só entra com o seu "ok" — e nunca no lugar do conteúdo da sua casa.
       </p>
       <a class="btn btn-primary" data-wa="Oi! Queria saber o que passaria na tela da minha loja. Meu negócio é: ">
         Quero ver como ficaria na minha loja
@@ -297,11 +281,50 @@
     <ul class="slots" data-reveal aria-label="Exemplo do que ocupa a rotação de uma tela">
       <li class="slot slot-free"><span class="slot-cat">Seus serviços e preços</span><span class="slot-state">Da casa</span></li>
       <li class="slot slot-free"><span class="slot-cat">Sua promoção da semana</span><span class="slot-state">Da casa</span></li>
-      <li class="slot slot-free"><span class="slot-cat">Horário e recados</span><span class="slot-state">Da casa</span></li>
+      <li class="slot slot-free"><span class="slot-cat">Horários e recados</span><span class="slot-state">Da casa</span></li>
       <li class="slot slot-free"><span class="slot-cat">Seu Instagram e contato</span><span class="slot-state">Da casa</span></li>
-      <li class="slot slot-free"><span class="slot-cat">Hora, tempo e informação útil</span><span class="slot-state">Ambiente</span></li>
-      <li class="slot-note">Exemplo de rotação. O que vai na sua tela a gente monta junto com você, antes de instalar.</li>
+      <li class="slot slot-free"><span class="slot-cat">Hora, clima e logo</span><span class="slot-state">Moldura</span></li>
+      <li class="slot-note">Exemplo de rotação. As imagens são suas: você sobe pelo painel ou manda no zap.</li>
     </ul>
+  </div>
+</section>
+
+<!-- ============ PAINEL MINHATELA ============ -->
+<section class="section" id="painel">
+  <div class="wrap painel-grid">
+    <div>
+      <p class="eyebrow" data-reveal><span class="dot"></span> Novo · Painel MinhaTela</p>
+      <h2 class="h2" data-reveal>Sua tela no seu celular. E uma IA de olho.</h2>
+      <p class="body-lg" data-reveal>
+        Quer trocar a promoção agora? Entra no painel, sobe a foto e pronto.
+        Se preferir, manda no zap que a gente coloca no ar.
+      </p>
+      <ul class="plan-list" data-reveal>
+        <li>Até 6 imagens suas, de 3 a 7 segundos cada</li>
+        <li>Arrasta pra mudar a ordem — chega na TV em até 5 minutos</li>
+        <li>Vídeos em Full HD, com app próprio na TV que volta sozinho</li>
+        <li>Login com Google + Authenticator</li>
+      </ul>
+      <div class="painel-ia" data-reveal>
+        <p class="t-label">Proteção com IA</p>
+        <p>
+          Toda imagem passa por uma IA antes de ir pro ar. Ela barra dado sensível — documento,
+          CPF, cartão, receita ou telefone de cliente — e conteúdo impróprio. Você vê o motivo na hora.
+          <strong>Nada disso vai parar na TV da sua loja, nem por engano.</strong>
+        </p>
+      </div>
+    </div>
+
+    <figure class="painel-phone" data-reveal aria-label="Exemplo do painel MinhaTela no celular">
+      <figcaption class="painel-phone-head"><strong>Sua empresa</strong><span>3 de 6 imagens suas</span></figcaption>
+      <ul class="slots">
+        <li class="slot slot-free"><span class="slot-cat">Combo do mês</span><span class="slot-state">✓ Checada pela IA</span></li>
+        <li class="slot slot-ad"><span class="slot-cat">Anúncio parceiro</span><span class="slot-state">Tela cheia</span></li>
+        <li class="slot slot-free"><span class="slot-cat">Tabela de preços</span><span class="slot-state">✓ Checada pela IA</span></li>
+        <li class="slot slot-taken"><span class="slot-cat">foto_balcao.jpg</span><span class="slot-state">✕ Barrada: CPF visível</span></li>
+      </ul>
+      <p class="painel-add">+ Adicionar imagem</p>
+    </figure>
   </div>
 </section>
 
@@ -320,8 +343,9 @@
         <li>A tela e o suporte de parede</li>
         <li>O aparelho que toca o conteúdo</li>
         <li>A instalação, no dia que der certo pra você</li>
-        <li>As artes da sua casa, todas elas</li>
-        <li>As trocas de conteúdo, sempre que você pedir</li>
+        <li>Colocar suas imagens no ar</li>
+        <li>Trocar as imagens quando você pedir no zap</li>
+        <li>O painel MinhaTela, com a IA que confere tudo</li>
         <li>Manutenção e troca do aparelho se der defeito</li>
       </ul>
       <a class="btn btn-primary btn-block" data-wa="Oi! Li o combinado no site e queria uma tela na minha loja. Meu negócio é: ">Quero começar por aqui</a>
@@ -333,8 +357,8 @@
       <ul class="plan-list">
         <li>Uma parede boa, onde quem espera consiga ver</li>
         <li>Uma tomada por perto</li>
+        <li>As artes da loja, prontas</li>
         <li>Deixar a tela ligada no horário da loja</li>
-        <li>Avisar no zap quando mudar preço ou promoção</li>
         <li>Falar com a gente se algo parar de funcionar</li>
       </ul>
       <p class="plan-note">É só isso. Não pedimos exclusividade, não pedimos comissão e não tem nada assinado que te prenda.</p>
@@ -353,15 +377,14 @@
         Boleto nosso você não vai receber — nunca.
       </p>
       <p class="owner-obj">
-        <strong>E de onde sai o dinheiro, então?</strong> Do outro lado. Quem anuncia na rede é
-        quem paga a conta. Enquanto a rede está sendo montada, seu ponto entra sem custo
-        e quem aparece na tela é você.
+        <strong>Ninguém dá tela de graça. Então quem paga?</strong> O anunciante parceiro da região.
+        De vez em quando a tela mostra um anúncio dele — só com o seu "ok" e nunca de concorrente.
       </p>
       <ul class="owner-list">
-        <li><b>Zero custo</b> — aparelho, instalação, arte e manutenção por nossa conta</li>
+        <li><b>Zero custo</b> — tela, aparelho, instalação e manutenção por nossa conta</li>
         <li><b>Sem fidelidade</b> — se um dia você não quiser mais, a gente desinstala e leva</li>
         <li><b>Sem concorrente seu na tela</b> — outro do seu ramo não aparece dentro da sua loja</li>
-        <li><b>Sem trabalho</b> — você não mexe em nada, é só deixar ligada</li>
+        <li><b>Sem boleto</b> — não é assinatura escondida: você nunca recebe cobrança nossa</li>
       </ul>
       <a class="btn btn-primary" data-wa="Oi! Queria uma tela sem custo na minha loja em Itapetininga. Meu negócio é: ">
         Chamar no WhatsApp
@@ -372,11 +395,46 @@
       <ul class="slots" aria-label="Resumo do custo para o estabelecimento">
         <li class="slot slot-free"><span class="slot-cat">Instalação</span><span class="slot-state">R$ 0</span></li>
         <li class="slot slot-free"><span class="slot-cat">Equipamento</span><span class="slot-state">R$ 0</span></li>
-        <li class="slot slot-free"><span class="slot-cat">Mensalidade</span><span class="slot-state">R$ 0</span></li>
-        <li class="slot slot-free"><span class="slot-cat">Criação das artes</span><span class="slot-state">R$ 0</span></li>
         <li class="slot slot-free"><span class="slot-cat">Manutenção</span><span class="slot-state">R$ 0</span></li>
+        <li class="slot slot-free"><span class="slot-cat">Mensalidade</span><span class="slot-state">R$ 0</span></li>
+        <li class="slot slot-free"><span class="slot-cat">Fidelidade e multa</span><span class="slot-state">Nenhuma</span></li>
+        <li class="slot-note">Seu único custo: a energia da tomada.</li>
       </ul>
     </div>
+  </div>
+</section>
+
+<!-- ============ VANTAGEM DE PARCEIRO ============ -->
+<section class="section" id="parceiro">
+  <div class="wrap painel-grid">
+    <div>
+      <p class="eyebrow" data-reveal><span class="dot"></span> Só pra quem tem tela</p>
+      <h2 class="h2" data-reveal>Tem tela na sua loja? Anuncie nas outras com desconto.</h2>
+      <p class="body-lg" data-reveal>
+        Quem recebe uma tela do PontoTela vira cliente parceiro. E parceiro paga menos
+        pra aparecer nas telas dos outros comércios da cidade.
+      </p>
+      <ul class="plan-list" data-reveal>
+        <li>Seu anúncio rodando onde outros clientes esperam</li>
+        <li>Preço com desconto exclusivo de parceiro</li>
+        <li>Nunca na tela de um concorrente seu</li>
+        <li>A mesma IA confere o anúncio antes de ir pro ar</li>
+      </ul>
+      <a class="btn btn-primary" data-wa="Oi! Queria saber do desconto de parceiro pra anunciar nas outras telas do PontoTela. Meu negócio é: " data-reveal>
+        Quero saber do desconto
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+
+    <figure class="rede" data-reveal>
+      <div class="rede-grid">
+        <div class="rede-tile is-you"><span class="t-label">● Sua loja</span><b>Sua tela</b></div>
+        <div class="rede-tile"><span class="t-label">Barbearia</span><b>Seu anúncio aqui</b></div>
+        <div class="rede-tile"><span class="t-label">Academia</span><b>Seu anúncio aqui</b></div>
+        <div class="rede-tile"><span class="t-label">Pet shop</span><b>Seu anúncio aqui</b></div>
+      </div>
+      <figcaption>Sua loja na rede de telas PontoTela de Itapetininga</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -396,7 +454,7 @@
       </details>
       <details class="faq-item">
         <summary>Quanto custa pro comércio ter a tela?</summary>
-        <div><p>Nada. Tela, suporte, aparelho, criação das artes, instalação, operação do conteúdo e manutenção são todos por conta do PontoTela. O único custo do lojista é a energia da tomada — equivalente à de uma TV comum ligada no horário comercial.</p></div>
+        <div><p>Nada. Tela, suporte, aparelho, instalação, publicação das imagens e manutenção são todos por conta do PontoTela. O único custo do lojista é a energia da tomada — equivalente à de uma TV comum ligada no horário comercial.</p></div>
       </details>
       <details class="faq-item">
         <summary>Qual é a pegadinha? Ninguém dá uma tela de graça.</summary>
@@ -412,11 +470,15 @@
       </details>
       <details class="faq-item">
         <summary>Preciso saber mexer em alguma coisa?</summary>
-        <div><p>Não. A tela liga e roda sozinha. Quando quiser mudar algo, é só mandar mensagem: a gente altera daqui, você nem chega perto do aparelho.</p></div>
+        <div><p>Não. A tela liga e roda sozinha. Pra trocar uma imagem, você usa o painel MinhaTela no celular — ou manda no zap e a gente troca daqui. Você nem chega perto do aparelho.</p></div>
       </details>
       <details class="faq-item">
         <summary>Preciso assinar contrato?</summary>
         <div><p>A gente deixa no papel só o que protege os dois lados: a tela continua sendo nossa e você pode pedir a retirada quando quiser. Não tem prazo mínimo, não tem multa, não tem fidelidade.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Quem vê o que eu subo pra tela?</summary>
+        <div><p>Antes da TV, uma IA. Toda imagem é conferida: se tiver dado sensível — documento, CPF, cartão, receita, telefone de cliente — ou conteúdo impróprio, ela barra e mostra o motivo na hora.</p></div>
       </details>
       <details class="faq-item">
         <summary>E se a tela quebrar ou parar?</summary>
@@ -424,7 +486,7 @@
       </details>
       <details class="faq-item">
         <summary>Quanto tempo demora pra instalar?</summary>
-        <div><p>Depois da visita e do ok nas artes, a instalação leva pouco mais de uma hora. A gente marca no horário que atrapalhar menos o seu movimento.</p></div>
+        <div><p>Depois da visita, a instalação leva pouco mais de uma hora. A gente marca no horário que atrapalhar menos o seu movimento.</p></div>
       </details>
       <details class="faq-item">
         <summary>O PontoTela atende fora de Itapetininga?</summary>
@@ -478,7 +540,9 @@
       <a href="#a-ideia">A ideia</a>
       <a href="#como-funciona">Nosso processo</a>
       <a href="#na-tela">O que roda na tela</a>
+      <a href="#painel">Painel MinhaTela</a>
       <a href="#combinado">O combinado</a>
+      <a href="#parceiro">Vantagem de parceiro</a>
       <a href="#faq">Dúvidas</a>
     </div>
     <div class="footer-col">
@@ -585,7 +649,7 @@
         "itemOffered": { "@id": "https://pontotela.com.br/#servico" },
         "price": "0",
         "priceCurrency": "BRL",
-        "description": "Instalação, conteúdo e manutenção da tela sem custo para o estabelecimento."
+        "description": "Instalação, equipamento e manutenção da tela sem custo para o estabelecimento."
       }]
     },
     {
@@ -594,7 +658,7 @@
       "name": "Tela de mídia indoor sem custo para comércios",
       "serviceType": "Mídia indoor / DOOH em ponto de venda",
       "category": "Publicidade e propaganda",
-      "description": "Instalação de uma tela digital dentro do comércio, sem custo de instalação, mensalidade ou manutenção. O PontoTela produz a arte, instala o equipamento, opera o conteúdo remotamente e faz a manutenção. Na tela passam os serviços, preços, horários e promoções do próprio comércio.",
+      "description": "Instalação de uma tela digital dentro do comércio, sem custo de instalação, mensalidade ou manutenção. O PontoTela instala o equipamento, publica as imagens do comércio e faz a manutenção. O lojista troca as imagens pelo painel MinhaTela no celular ou pelo WhatsApp, e uma IA barra conteúdo impróprio ou com dado sensível antes de ir ao ar. Na tela passam os serviços, preços, horários e promoções do próprio comércio.",
       "provider": { "@id": "https://pontotela.com.br/#organizacao" },
       "areaServed": { "@type": "City", "name": "Itapetininga" },
       "audience": {
@@ -612,7 +676,8 @@
         "name": "O que está incluso",
         "itemListElement": [
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tela, suporte e aparelho de reprodução" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Criação das artes do comércio" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Publicação das imagens do comércio" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Painel MinhaTela com moderação por IA" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Instalação no ponto" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Operação e troca de conteúdo remota" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Manutenção e troca de equipamento" } }
@@ -679,12 +744,17 @@
         {
           "@type": "Question",
           "name": "Preciso saber mexer em alguma coisa?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Não. A tela liga e roda sozinha. Quando quiser mudar algo, é só mandar mensagem: a gente altera daqui, você nem chega perto do aparelho." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Não. A tela liga e roda sozinha. Pra trocar uma imagem, você usa o painel MinhaTela no celular — ou manda no zap e a gente troca daqui. Você nem chega perto do aparelho." }
         },
         {
           "@type": "Question",
           "name": "Preciso assinar contrato?",
           "acceptedAnswer": { "@type": "Answer", "text": "A gente deixa no papel só o que protege os dois lados: a tela continua sendo nossa e você pode pedir a retirada quando quiser. Não tem prazo mínimo, não tem multa, não tem fidelidade." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quem vê o que eu subo pra tela?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Antes da TV, uma IA. Toda imagem é conferida: se tiver dado sensível — documento, CPF, cartão, receita, telefone de cliente — ou conteúdo impróprio, ela barra e mostra o motivo na hora." }
         },
         {
           "@type": "Question",
@@ -694,7 +764,7 @@
         {
           "@type": "Question",
           "name": "Quanto tempo demora pra instalar?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Depois da visita e do ok nas artes, a instalação leva pouco mais de uma hora. A gente marca no horário que atrapalhar menos o seu movimento." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Depois da visita, a instalação leva pouco mais de uma hora. A gente marca no horário que atrapalhar menos o seu movimento." }
         },
         {
           "@type": "Question",
@@ -704,7 +774,7 @@
         {
           "@type": "Question",
           "name": "Quanto custa pro comércio ter a tela?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Nada. Tela, suporte, aparelho, criação das artes, instalação, operação do conteúdo e manutenção são todos por conta do PontoTela. O único custo do lojista é a energia da tomada — equivalente à de uma TV comum ligada no horário comercial." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Nada. Tela, suporte, aparelho, instalação, publicação das imagens e manutenção são todos por conta do PontoTela. O único custo do lojista é a energia da tomada — equivalente à de uma TV comum ligada no horário comercial." }
         }
       ]
     }
@@ -712,6 +782,6 @@
 }
 </script>
 
-<script src="main.js" defer></script>
+<script src="main.js?v=20261207c" defer></script>
 </body>
 </html>
