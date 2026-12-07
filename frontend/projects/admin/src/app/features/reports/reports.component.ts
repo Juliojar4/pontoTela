@@ -8,7 +8,7 @@ import { ReportsService } from '../../core/reports.service';
   selector: 'app-reports',
   imports: [FormsModule],
   template: `
-    <div class="page-head">
+    <div class="page-head">   
       <h1>Relatórios</h1>
       <span class="sub">Sua prova de entrega para o anunciante</span>
     </div>
