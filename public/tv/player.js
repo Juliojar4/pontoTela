@@ -28,7 +28,9 @@
   var idx = 0;
   var seq = 0;
   var advanceTimer = null;
-  var bootTime = new Date().getTime();
+  // reloadAt visto no 1o heartbeat. Nao compara com o relogio da TV: TV com hora atrasada
+  // achava que todo reload era novo e recarregava a pagina em loop ("Carregando...").
+  var lastReload; // undefined = ainda nao houve heartbeat
   var screenKey = detectScreen();
 
   // ---------- diagnostico ----------
@@ -270,11 +272,14 @@
     request('POST', '/api/heartbeat/' + encodeURIComponent(screenKey), null, function (text) {
       var data = parse(text);
       // O painel pediu reload desta tela depois que este player carregou.
-      if (!data || !data.reloadAt || data.reloadAt <= bootTime) return;
+      if (!data) return;
+      var at = data.reloadAt || 0;
+      if (lastReload === undefined) { lastReload = at; return; }
+      if (at === lastReload) return;
       // location.reload() derruba a tela cheia, e o navegador so devolve com um gesto do
       // usuario. Em tela cheia, recarrega so a programacao e recomeca do primeiro item.
       if (isFullscreen()) {
-        bootTime = data.reloadAt;
+        lastReload = at;
         fetchPlaylist(function () { idx = 0; playNext(); });
       } else {
         location.reload();
